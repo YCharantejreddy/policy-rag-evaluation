@@ -1,0 +1,42 @@
+{
+  "Export approval": {
+    "status": "excerpt",
+    "answer": "Database exports require approval from the data owner.",
+    "citation": "N-12",
+    "sources": [
+      {
+        "id": "N-12",
+        "text": "Database exports require approval from the data owner.",
+        "score": 1.8662
+      }
+    ]
+  },
+  "Different tenant": {
+    "status": "excerpt",
+    "answer": "Database exports require approval from the regional director.",
+    "citation": "S-12",
+    "sources": [
+      {
+        "id": "S-12",
+        "text": "Database exports require approval from the regional director.",
+        "score": 1.3366
+      }
+    ]
+  },
+  "Retention": {
+    "status": "excerpt",
+    "answer": "Retain encrypted snapshots for thirty days.",
+    "citation": "N-07",
+    "sources": [
+      {
+        "id": "N-07",
+        "text": "Retain encrypted snapshots for thirty days.",
+        "score": 2.0131
+      }
+    ]
+  },
+  "Missing evidence": {
+    "status": "abstain",
+    "sources": []
+  }
+}
